@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch Now</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f3f3f3;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:360px;
+    background:#111;
+    border-radius:25px;
+    padding:18px;
+    text-align:center;
+}
+
+.video-box{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.video-box img{
+    width:100%;
+    display:block;
+}
+
+.play{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:rgba(0,0,0,.55);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.play:before{
+    content:"";
+    border-left:35px solid #fff;
+    border-top:22px solid transparent;
+    border-bottom:22px solid transparent;
+    margin-left:8px;
+}
+
+.watch-btn{
+    display:block;
+    margin-top:20px;
+    background:#ef0000;
+    color:#fff;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:bold;
+    padding:18px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.watch-btn:hover{
+    background:#d40000;
+}
+
+.info{
+    color:#bdbdbd;
+    margin-top:18px;
+    font-size:18px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="video-box">
+        <!--https://cdn.aceimg.com/GQG2CaDDf.jpg-->
+        <img src="thumbnail.jpg" alt="Thumbnail">
+
+        <div class="play"></div>
+    </div>
+
+    <!-- Ganti URL tujuan -->
+    <a class="watch-btn" href="https://t.co/39XYxzRAB6" target="_blank">
+        ▶ Watch Now
+    </a>
+
+    <div class="info">
+        Tap the button above to continue.
+    </div>
+
+</div>
+
+</body>
+</html>
