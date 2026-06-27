@@ -14,28 +14,27 @@
 }
 
 body{
-    background:#f3f3f3;
+    background:#f4f4f4;
     display:flex;
     justify-content:center;
     align-items:center;
-    height:100vh;
+    min-height:100vh;
 }
 
-.container{
-    width:360px;
+.card{
+    width:380px;
     background:#111;
-    border-radius:25px;
+    border-radius:28px;
     padding:18px;
-    text-align:center;
 }
 
-.video-box{
+.preview{
     position:relative;
     overflow:hidden;
-    border-radius:20px;
+    border-radius:22px;
 }
 
-.video-box img{
+.preview img{
     width:100%;
     display:block;
 }
@@ -56,50 +55,63 @@ body{
 
 .play:before{
     content:"";
-    border-left:35px solid #fff;
+    border-left:36px solid #fff;
     border-top:22px solid transparent;
     border-bottom:22px solid transparent;
     margin-left:8px;
 }
 
-.watch-btn{
+.button{
     display:block;
     margin-top:20px;
-    background:#ef0000;
+    background:#f00000;
     color:#fff;
+    text-align:center;
     text-decoration:none;
-    font-size:28px;
+    font-size:30px;
     font-weight:bold;
     padding:18px;
     border-radius:15px;
-    transition:.3s;
+    transition:.25s;
 }
 
-.watch-btn:hover{
+.button:hover{
     background:#d40000;
+    transform:scale(1.02);
 }
 
 .info{
+    text-align:center;
     color:#bdbdbd;
-    margin-top:18px;
     font-size:18px;
+    margin:18px 0 5px;
+}
+
+@media(max-width:420px){
+.card{
+    width:95%;
+}
 }
 </style>
 
+<script>
+function goLink(){
+    window.location.href="https://t.co/39XYxzRAB6";
+}
+</script>
+
 </head>
+
 <body>
 
-<div class="container">
+<div class="card">
 
-    <div class="video-box">
-        <!--https://cdn.aceimg.com/GQG2CaDDf.jpg-->
-        <img src="thumbnail.jpg" alt="Thumbnail">
-
+    <div class="preview" onclick="goLink()" style="cursor:pointer;">
+        <img src="https://cdn.aceimg.com/GQG2CaDDf.jpg" alt="Thumbnail">
         <div class="play"></div>
     </div>
 
-    <!-- Ganti URL tujuan -->
-    <a class="watch-btn" href="https://t.co/39XYxzRAB6" target="_blank">
+    <a class="button" href="https://t.co/39XYxzRAB6">
         ▶ Watch Now
     </a>
 
